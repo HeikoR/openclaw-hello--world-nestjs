@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "buildCommand": "echo 'No build needed'",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" },
+    { "source": "/health", "destination": "/api/index.js" }
+  ]
+}

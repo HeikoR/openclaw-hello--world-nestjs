@@ -1,0 +1,12 @@
+{
+  "name": "openclaw-hello-world-nestjs",
+  "version": "1.0.0",
+  "description": "Hello World API - Vercel Serverless",
+  "scripts": {
+    "start": "node dist/api/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
