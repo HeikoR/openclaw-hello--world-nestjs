@@ -1,0 +1,6 @@
+{
+  "name": "openclaw-hello-backend",
+  "dependencies": {
+    "cors": "^2.8.5"
+  }
+}
